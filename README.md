@@ -42,7 +42,7 @@ The following stages are covered:
    ```bash
    pip install pillow
 
-2. Execute the script
+2. Execute the script <br>
     python p2p.py
 
 ## Output
@@ -51,16 +51,16 @@ The script generates SAP-style screenshots for:
 
 Purchase Requisition 
       <img width="548" height="314" alt="image" src="https://github.com/user-attachments/assets/1ae21060-eaa6-4898-a1a0-0abea94055a4" />
-      Fig 1: PR Creation (ME51N)
+      Fig 1: PR Creation (ME51N)<br>
 Purchase Order 
       <img width="516" height="322" alt="image" src="https://github.com/user-attachments/assets/7570a7d4-17d2-4b56-b720-8d52ca4831dd" />
-      Fig 2: PO Creation (ME21N)
+      Fig 2: PO Creation (ME21N)<br>
 Goods Receipt 
       <img width="488" height="279" alt="image" src="https://github.com/user-attachments/assets/d39034cf-9617-48f7-8b69-2d23744ab5a4" />
-      Fig 3: Goods Receipt
+      Fig 3: Goods Receipt<br>
 Invoice Verification 
       <img width="527" height="294" alt="image" src="https://github.com/user-attachments/assets/a471f69e-eedf-4053-9b3b-53e4913884eb" />
-      Fig 4:Invoice Verification
+      Fig 4:Invoice Verification<br>
 
 These outputs can be directly used in project reports and documentation.
 
@@ -77,5 +77,5 @@ Introduce workflow automation simulation
 Develop a web-based interface for dynamic generation
 
 ## 👩‍💻 Author
-Rishika Mal
-B.Tech CSE, KIIT University
+Rishika Mal<br>
+23051527, B.Tech CSE, KIIT University
