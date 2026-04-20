@@ -51,13 +51,13 @@ The script generates SAP-style screenshots for:
 
 Purchase Requisition 
       <img width="548" height="314" alt="image" src="https://github.com/user-attachments/assets/1ae21060-eaa6-4898-a1a0-0abea94055a4" />
-      Fig 1: PR Creation (ME51N)<br>
+      Fig 1: PR Creation (ME51N)<br><br>
 Purchase Order 
       <img width="516" height="322" alt="image" src="https://github.com/user-attachments/assets/7570a7d4-17d2-4b56-b720-8d52ca4831dd" />
-      Fig 2: PO Creation (ME21N)<br>
+      Fig 2: PO Creation (ME21N)<br><br> 
 Goods Receipt 
       <img width="488" height="279" alt="image" src="https://github.com/user-attachments/assets/d39034cf-9617-48f7-8b69-2d23744ab5a4" />
-      Fig 3: Goods Receipt<br>
+      Fig 3: Goods Receipt<br><br>
 Invoice Verification 
       <img width="527" height="294" alt="image" src="https://github.com/user-attachments/assets/a471f69e-eedf-4053-9b3b-53e4913884eb" />
       Fig 4:Invoice Verification<br>
