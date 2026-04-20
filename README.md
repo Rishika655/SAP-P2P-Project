@@ -65,16 +65,16 @@ Invoice Verification
 These outputs can be directly used in project reports and documentation.
 
 ## 🎯 Use Cases
-Academic ERP/SAP project submissions
-Understanding procurement workflows
-Visual documentation for reports
-Viva and presentation support
+Academic ERP/SAP project submissions<br>
+Understanding procurement workflows<br>
+Visual documentation for reports<br>
+Viva and presentation support<br>
 
 ## 🔮 Future Improvements
-Add RFQ and vendor comparison screens
-Enhance UI to resemble SAP Fiori design
-Introduce workflow automation simulation
-Develop a web-based interface for dynamic generation
+Add RFQ and vendor comparison screens<br>
+Enhance UI to resemble SAP Fiori design<br>
+Introduce workflow automation simulation<br>
+Develop a web-based interface for dynamic generation<br>
 
 ## 👩‍💻 Author
 Rishika Mal<br>
